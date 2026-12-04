@@ -1,0 +1,13 @@
+Hello {!Case.Contact},
+
+We would like to provide you with an update regarding your support request.
+
+Case Number: {!Case.CaseNumber}
+Status: {!Case.Status}
+
+our team is actively working on your issue. 
+
+If you have further questions, feel free to contact us.
+
+Thank you,
+Support Team

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>AI-Powered CST System is a Salesforce-based application that uses AI to streamline customer support by managing cases, categorizing issues, prioritizing requests, and helping support agents resolve customer problems efficiently.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>AI-Powered CST System</label>
+    <navType>Standard</navType>
+    <tabs>standard-Case</tabs>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>Support_Category__c</tabs>
+    <tabs>SLA_Policy__c</tabs>
+    <tabs>AI_Feedback__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>AI_Powered_CST_System_UtilityBar</utilityBar>
+</CustomApplication>
